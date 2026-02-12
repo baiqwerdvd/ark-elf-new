@@ -1,0 +1,6 @@
+---
+source: crates/il2cpp/src/metadata.rs
+expression: metadata.interface_offsets.first()
+---
+interface_type_index: 10049
+offset: 4

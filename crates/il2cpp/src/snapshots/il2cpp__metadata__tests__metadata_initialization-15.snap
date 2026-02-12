@@ -1,0 +1,11 @@
+---
+source: crates/il2cpp/src/metadata.rs
+expression: metadata.events.first()
+---
+name_index: 1365
+type_index: 65164
+add: 6
+remove: 7
+raise: -1
+custom_attribute_index: 0
+token: 335544321

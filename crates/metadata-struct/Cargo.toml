@@ -1,0 +1,25 @@
+[package]
+name = "metadata_struct"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]
+elf_reader.workspace = true
+versioned_serialization.workspace = true
+versioned_serialization_derive.workspace = true
+# il2cpp.workspace =true
+
+bitflags.workspace = true
+
+thiserror.workspace = true
+
+serde.workspace = true
+serde_json.workspace = true
+num-derive.workspace = true
+
+num-traits.workspace = true
+
+get-size2.workspace = true
+
+[dev-dependencies]
+insta.workspace = true

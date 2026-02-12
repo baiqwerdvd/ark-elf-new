@@ -1,0 +1,10 @@
+---
+source: crates/il2cpp/src/metadata.rs
+expression: metadata.generic_parameters.first()
+---
+owner_index: 0
+name_index: 181
+constraints_start: 0
+constraints_count: 0
+num: 0
+flags: 0

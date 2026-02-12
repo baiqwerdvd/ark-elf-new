@@ -1,0 +1,7 @@
+---
+source: crates/il2cpp/src/metadata.rs
+expression: metadata.parameter_default_values.first()
+---
+parameter_index: 47
+type_index: 29960
+data_index: 8

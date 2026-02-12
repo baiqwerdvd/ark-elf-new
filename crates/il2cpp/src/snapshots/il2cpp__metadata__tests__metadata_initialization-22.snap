@@ -1,0 +1,10 @@
+---
+source: crates/il2cpp/src/metadata.rs
+expression: metadata.generic_parameters.last()
+---
+owner_index: 2658
+name_index: 932839
+constraints_start: 1441
+constraints_count: 1
+num: 0
+flags: 24

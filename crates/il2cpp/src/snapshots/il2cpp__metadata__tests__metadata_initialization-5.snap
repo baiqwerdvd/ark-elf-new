@@ -1,0 +1,21 @@
+---
+source: crates/il2cpp/src/metadata.rs
+expression: metadata.methods.first()
+---
+name_index: 71
+declaring_type: 1
+return_type: 1525
+return_parameter_token: 0
+parameter_start: -1
+custom_attribute_index: 0
+generic_container_index: -1
+method_index: 0
+invoker_index: 0
+reverse_p_invoke_wrapper_index: 0
+rgctx_start_index: 0
+rgctx_count: 0
+token: 100663297
+flags: 2182
+impl_flags: 0
+slot: 65535
+parameter_count: 0

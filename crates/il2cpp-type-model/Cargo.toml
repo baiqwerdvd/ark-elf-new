@@ -1,0 +1,6 @@
+[package]
+name = "il2cpp-type-model"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]

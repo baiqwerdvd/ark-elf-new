@@ -1,0 +1,10 @@
+---
+source: crates/il2cpp/src/metadata.rs
+expression: metadata.properties.last()
+---
+name_index: 6043107
+get: 3
+set: -1
+attrs: 0
+custom_attribute_index: 0
+token: 385875973

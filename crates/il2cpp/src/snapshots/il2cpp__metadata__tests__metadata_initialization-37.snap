@@ -1,0 +1,5 @@
+---
+source: crates/il2cpp/src/metadata.rs
+expression: metadata.attribute_type_indices
+---
+[]

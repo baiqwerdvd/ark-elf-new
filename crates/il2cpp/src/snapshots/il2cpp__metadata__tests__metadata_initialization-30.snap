@@ -1,0 +1,7 @@
+---
+source: crates/il2cpp/src/metadata.rs
+expression: metadata.parameter_default_values.last()
+---
+parameter_index: 198193
+type_index: 53849
+data_index: 5290584

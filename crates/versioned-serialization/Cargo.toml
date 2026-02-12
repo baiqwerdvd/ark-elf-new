@@ -1,0 +1,16 @@
+[package]
+name = "versioned_serialization"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]
+versioned_serialization_derive.workspace = true
+
+byteorder.workspace = true
+bytes.workspace = true
+
+serde.workspace = true
+
+thiserror.workspace = true
+
+get-size2.workspace = true

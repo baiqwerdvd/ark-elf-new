@@ -1,0 +1,8 @@
+---
+source: crates/il2cpp/src/metadata.rs
+expression: metadata.generic_containers.last()
+---
+owner_index: 232906
+type_argc: 1
+is_method: 1
+generic_parameter_start: 3342

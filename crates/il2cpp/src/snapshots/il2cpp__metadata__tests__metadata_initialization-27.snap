@@ -1,0 +1,30 @@
+---
+source: crates/il2cpp/src/metadata.rs
+expression: metadata.assemblies.first()
+---
+image_index: 0
+token: 5115930
+custom_attribute_index: 16
+referenced_assembly_start: 5115939
+referenced_assembly_count: 32772
+aname:
+  name_index: 0
+  culture_index: 1
+  hash_value_index: 0
+  public_key_index: 4
+  hash_alg: 0
+  hash_len: 0
+  flags: 0
+  major: 1448901303
+  minor: -1981795303
+  build: 4
+  revision: 536870913
+  public_key_token:
+    - 82
+    - 0
+    - 0
+    - 0
+    - 13
+    - 0
+    - 0
+    - 0

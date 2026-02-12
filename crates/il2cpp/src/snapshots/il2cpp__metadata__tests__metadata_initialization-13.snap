@@ -1,0 +1,10 @@
+---
+source: crates/il2cpp/src/metadata.rs
+expression: metadata.properties.first()
+---
+name_index: 93
+get: 0
+set: -1
+attrs: 0
+custom_attribute_index: 0
+token: 385875969

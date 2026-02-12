@@ -1,0 +1,6 @@
+---
+source: crates/il2cpp/src/metadata.rs
+expression: metadata.attribute_data_ranges.last()
+---
+token: 536870912
+start_offset: 1292934

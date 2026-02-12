@@ -1,0 +1,39 @@
+---
+source: crates/il2cpp/src/metadata.rs
+expression: metadata.types.last()
+---
+name_index: 6044148
+namespace_index: 5126523
+custom_attribute_index: 0
+by_val_type_index: 61522
+by_ref_type_index: 0
+declaring_type_index: -1
+parent_index: 61523
+element_type_index: 61522
+rgctx_start_index: 0
+rgctx_count: 0
+generic_container_index: -1
+reverse_p_invoke_wrapper_index: 0
+marshaling_functions_index: 0
+ccw_function_index: 0
+guid_index: 0
+flags: 1048832
+field_index: -1
+method_index: 232909
+event_index: -1
+property_index: -1
+nested_type_index: -1
+interfaces_index: -1
+vtable_index: 374552
+interface_offsets_start: -1
+method_count: 1
+property_count: 0
+field_count: 0
+event_count: 0
+nested_type_count: 0
+v_table_count: 4
+interfaces_count: 0
+interface_offsets_count: 0
+bitfield:
+  value: 3108
+token: 33554435

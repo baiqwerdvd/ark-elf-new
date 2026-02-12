@@ -1,0 +1,23 @@
+[package]
+name = "il2cpp"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]
+elf_reader.workspace = true
+metadata_struct.workspace = true
+test_utils.workspace = true
+versioned_serialization.workspace = true
+
+eyre.workspace = true
+
+bytes.workspace = true
+
+thiserror.workspace = true
+
+tracing.workspace = true
+
+get-size2.workspace = true
+
+[dev-dependencies]
+insta.workspace = true

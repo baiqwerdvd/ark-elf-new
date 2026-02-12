@@ -1,0 +1,35 @@
+#[cfg(not(target_arch = "x86"))]
+use mimalloc::MiMalloc;
+
+#[cfg(not(target_arch = "x86"))]
+#[global_allocator]
+static GLOBAL: MiMalloc = MiMalloc;
+
+fn main() -> eyre::Result<()> {
+    tokio::runtime::Builder::new_multi_thread()
+        .enable_all()
+        .thread_name_fn(|| {
+            static ATOMIC_ID: std::sync::atomic::AtomicUsize =
+                std::sync::atomic::AtomicUsize::new(0);
+            let id = ATOMIC_ID.fetch_add(1, std::sync::atomic::Ordering::SeqCst);
+            format!("tokio-main-{id}")
+        })
+        .build()
+        .unwrap()
+        .block_on(async {
+            // Unwrap is safe here as it will only fail if called more than once.
+            color_eyre::install().unwrap();
+
+            let args: Vec<_> = std::env::args().collect();
+            tracing::debug!(?args, "cmd line arguments");
+
+            match <ark_elf::Cli as clap::Parser>::parse().drive().await {
+                Ok(()) => std::process::exit(0),
+                Err(error) => {
+                    tracing::error!(?error, "fatal error");
+
+                    std::process::exit(-1)
+                }
+            }
+        })
+}

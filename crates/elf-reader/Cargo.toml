@@ -1,0 +1,18 @@
+[package]
+name = "elf_reader"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]
+test_utils.workspace = true
+versioned_serialization.workspace = true
+bitflags.workspace = true
+byteorder.workspace = true
+
+bytes.workspace = true
+
+thiserror.workspace = true
+
+tracing.workspace = true
+
+get-size2.workspace = true

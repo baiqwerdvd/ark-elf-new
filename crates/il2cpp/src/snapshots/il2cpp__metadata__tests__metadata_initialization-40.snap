@@ -1,0 +1,6 @@
+---
+source: crates/il2cpp/src/metadata.rs
+expression: metadata.attribute_data_ranges.first()
+---
+token: 33554434
+start_offset: 0

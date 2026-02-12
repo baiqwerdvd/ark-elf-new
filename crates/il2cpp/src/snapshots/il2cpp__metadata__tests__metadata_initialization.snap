@@ -1,0 +1,202 @@
+---
+source: crates/il2cpp/src/metadata.rs
+expression: metadata.header
+---
+sanity: 0
+version: 0
+string_literal_offset: 0
+string_literal_size: 0
+string_literal_data_offset: 0
+string_literal_data_size: 0
+string_offset: 0
+string_size: 0
+events_offset: 0
+events_size: 0
+properties_offset: 0
+properties_size: 0
+methods_offset: 0
+methods_size: 0
+parameter_default_values_offset: 0
+parameter_default_values_size: 0
+field_default_values_offset: 0
+field_default_values_size: 0
+field_and_parameter_default_value_data_offset: 0
+field_and_parameter_default_value_data_size: 0
+field_marshaled_sizes_offset: 0
+field_marshaled_sizes_size: 0
+parameters_offset: 0
+parameters_size: 0
+fields_offset: 0
+fields_size: 0
+generic_parameters_offset: 0
+generic_parameters_size: 0
+generic_parameter_constraints_offset: 0
+generic_parameter_constraints_size: 0
+generic_containers_offset: 0
+generic_containers_size: 0
+nested_types_offset: 0
+nested_types_size: 0
+interfaces_offset: 0
+interfaces_size: 0
+vtable_methods_offset: 0
+vtable_methods_size: 0
+interface_offsets_offset: 0
+interface_offsets_size: 0
+type_definitions_offset: 0
+type_definitions_size: 0
+rgctx_entries_offset: 0
+rgctx_entries_count: 0
+images_offset: 0
+images_size: 0
+assemblies_offset: 0
+assemblies_size: 0
+metadata_usage_lists_offset: 0
+metadata_usage_lists_count: 0
+metadata_usage_pairs_offset: 0
+metadata_usage_pairs_count: 0
+field_refs_offset: 0
+field_refs_size: 0
+referenced_assemblies_offset: 0
+referenced_assemblies_size: 0
+attributes_info_offset: 0
+attributes_info_count: 0
+attributes_types_offset: 0
+attributes_types_count: 0
+attribute_data_offset: 0
+attribute_data_size: 0
+attribute_data_range_offset: 0
+attribute_data_range_size: 0
+unresolved_indirect_call_parameter_types_offset: 0
+unresolved_indirect_call_parameter_types_size: 0
+unresolved_indirect_call_parameter_ranges_offset: 0
+unresolved_indirect_call_parameter_ranges_size: 0
+windows_runtime_type_names_offset: 0
+windows_runtime_type_names_size: 0
+windows_runtime_strings_offset: 0
+windows_runtime_strings_size: 0
+exported_type_definitions_offset: 0
+exported_type_definitions_size: 0
+string_literals:
+  offset: 0
+  section_size: 0
+  count: 0
+string_literal_data:
+  offset: 0
+  section_size: 0
+  count: 0
+strings:
+  offset: 0
+  section_size: 0
+  count: 0
+events:
+  offset: 0
+  section_size: 0
+  count: 0
+properties:
+  offset: 0
+  section_size: 0
+  count: 0
+methods:
+  offset: 0
+  section_size: 0
+  count: 0
+parameter_default_values:
+  offset: 0
+  section_size: 0
+  count: 0
+field_default_values:
+  offset: 0
+  section_size: 0
+  count: 0
+field_and_parameter_default_value_data:
+  offset: 0
+  section_size: 0
+  count: 0
+field_marshaled_sizes:
+  offset: 0
+  section_size: 0
+  count: 0
+parameters:
+  offset: 0
+  section_size: 0
+  count: 0
+fields:
+  offset: 0
+  section_size: 0
+  count: 0
+generic_parameters:
+  offset: 0
+  section_size: 0
+  count: 0
+generic_parameter_constraints:
+  offset: 0
+  section_size: 0
+  count: 0
+generic_containers:
+  offset: 0
+  section_size: 0
+  count: 0
+nested_types:
+  offset: 0
+  section_size: 0
+  count: 0
+interfaces:
+  offset: 0
+  section_size: 0
+  count: 0
+vtable_methods:
+  offset: 0
+  section_size: 0
+  count: 0
+interface_offsets:
+  offset: 0
+  section_size: 0
+  count: 0
+type_definitions:
+  offset: 0
+  section_size: 0
+  count: 0
+images:
+  offset: 0
+  section_size: 0
+  count: 0
+assemblies:
+  offset: 0
+  section_size: 0
+  count: 0
+field_refs:
+  offset: 0
+  section_size: 0
+  count: 0
+referenced_assemblies:
+  offset: 0
+  section_size: 0
+  count: 0
+attribute_data:
+  offset: 0
+  section_size: 0
+  count: 0
+attribute_data_ranges:
+  offset: 0
+  section_size: 0
+  count: 0
+unresolved_indirect_call_parameter_types:
+  offset: 0
+  section_size: 0
+  count: 0
+unresolved_indirect_call_parameter_ranges:
+  offset: 0
+  section_size: 0
+  count: 0
+windows_runtime_type_names:
+  offset: 0
+  section_size: 0
+  count: 0
+windows_runtime_strings:
+  offset: 0
+  section_size: 0
+  count: 0
+exported_type_definitions:
+  offset: 0
+  section_size: 0
+  count: 0
